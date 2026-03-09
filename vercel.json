@@ -1,0 +1,8 @@
+{
+    "rewrites": [
+        {
+            "source": "/install",
+            "destination": "https://raw.githubusercontent.com/Enriquefft/Mere/main/scripts/install.sh"
+        }
+    ]
+}
